@@ -1,12 +1,12 @@
 {
   "last_price": {
-    "BTCUSDT": 59375.18,
-    "ETHUSDT": 1655.67,
-    "SOLUSDT": 71.04
+    "BTCUSDT": 59354.08,
+    "ETHUSDT": 1658.13,
+    "SOLUSDT": 72.12
   },
   "last_alert": {
     "ETHUSDT": 1795985943.875589,
-    "SOLUSDT": 1795985943.875589,
+    "SOLUSDT": 1796088126.5076416,
     "BTCUSDT": 1796039992.4560847
   }
 }
